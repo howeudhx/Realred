@@ -1,12 +1,12 @@
 -- discord.gg/syncrypt
 
 -- TODO: Replace CORE FILE HERE with the actual core script URL.
-loadstring(game:HttpGet("CORE FILE HERE"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/howeudhx/Realred/refs/heads/main/core_renamed_clean.lua"))()
 
 -- TODO: Replace UI FILE HERE with the actual UI library URL.
-local window = loadstring(game:HttpGet("UI FILE HERE"))():MakeWindow({
+local window = loadstring(game:HttpGet("https://raw.githubusercontent.com/howeudhx/Realred/refs/heads/main/ui_redesing_clean.lua"))():MakeWindow({
 	Title = "Redz Hub : Blox Fruits",
-	SubTitle = " ",
+	SubTitle = "Renamed All",
 	SaveFolder = "oknaiget.json"
 })
 
